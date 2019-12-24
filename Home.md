@@ -1,1 +1,1 @@
-Welcome to the algorithm wiki!
+More details: ["Algorithm"](https://yuzhouwan.com/posts/666/)
